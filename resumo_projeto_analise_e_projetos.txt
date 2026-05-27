@@ -1,0 +1,46 @@
+RESUMO — PROJETO DE ANÁLISE E PROJETOS DE SISTEMAS
+3º ANO DO ENSINO MÉDIO TÉCNICO
+
+A apresentação "Sprint Zero: Análise e Projeto de Sistemas" propõe transformar a turma em uma pequena software house. A ideia é que os alunos deixem de apenas programar tarefas isoladas e passem a resolver problemas reais por meio de um projeto simples, documentado, versionado e funcional.
+
+A atividade será feita em dupla, integrada ao aprendizado de Java e ao uso do GitHub. Como a turma já estudou variáveis, métodos, estruturas de controle, arrays, POO básica e noções de banco de dados, o projeto deve ter escopo pequeno e viável.
+
+O ideal é desenvolver um MVP web simples, como:
+- sistema de chamados;
+- agenda online;
+- sistema de biblioteca;
+- controle financeiro simples;
+- sistema de pedidos;
+- controle escolar;
+- sistema de tarefas.
+
+Etapas principais:
+1. Escolher um problema real.
+2. Definir público-alvo e objetivo do sistema.
+3. Levantar requisitos funcionais e não funcionais.
+4. Criar casos de uso simples.
+5. Modelar o banco de dados.
+6. Criar o repositório no GitHub.
+7. Organizar tarefas em Issues.
+8. Desenvolver o MVP.
+9. Testar e revisar.
+10. Apresentar o projeto final.
+
+Uso do GitHub:
+- Criar um repositório por dupla.
+- Adicionar o colega como colaborador.
+- Criar README.md.
+- Usar Issues para dividir tarefas.
+- Fazer commits pequenos.
+- Usar branches e Pull Requests se possível.
+
+Uso de IA:
+A IA pode ajudar a revisar textos, sugerir requisitos, explicar erros, organizar tarefas e melhorar a documentação. Porém, os alunos devem entender tudo o que entregarem.
+
+Carga horária estimada no 2º trimestre de 2026:
+O 2º trimestre do calendário escolar do Paraná vai de 18/05 a 04/09. Com 2 aulas de 50 minutos por semana:
+- segunda, terça ou quarta: cerca de 14 encontros, 28 aulas, 23h20;
+- quinta ou sexta: cerca de 13 encontros, 26 aulas, 21h40.
+
+Prompt resumido para IA:
+Analise a apresentação anexada sobre Sprint Zero e Análise e Projeto de Sistemas. Crie um plano prático para uma turma do 3º ano do Ensino Médio Técnico desenvolver, em dupla, um MVP web simples integrado à linguagem Java. A turma já estudou variáveis, métodos, estruturas de controle, arrays, POO básica e noções iniciais de banco de dados. Temos 2 aulas de 50 minutos por semana no 2º trimestre. Inclua etapas do projeto, cronograma semanal, uso do GitHub em dupla, sugestões de projetos, modelo de README, backlog, requisitos, casos de uso, modelagem de dados, prompts de IA e critérios de avaliação.

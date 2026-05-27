@@ -1,0 +1,241 @@
+PROJETO DETALHADO — ANÁLISE E PROJETOS DE SISTEMAS
+3º ANO DO ENSINO MÉDIO TÉCNICO | 2º TRIMESTRE
+
+Contexto da atividade
+A proposta analisada parte da apresentação "Sprint Zero: Análise e Projeto de Sistemas", que organiza a turma como uma pequena software house. A ideia central é substituir uma abordagem tradicional, baseada apenas em prova escrita e trabalho no pendrive, por uma experiência de projeto real, com papéis, rituais, backlog, GitHub, documentação, modelagem e desenvolvimento incremental.
+
+A atividade será desenvolvida em dupla, na unidade curricular de Análise e Projetos de Sistemas, integrada ao aprendizado de Java. A turma já possui base em variáveis, métodos, estruturas de controle, arrays, instâncias de classes e POO básica, além de noções iniciais de modelagem conceitual, lógica e alguns comandos SQL simples, como SELECT e INSERT.
+
+Objetivo pedagógico
+Desenvolver um projeto de sistema simples, funcional e bem documentado, conectando análise de requisitos, modelagem, prototipação, versionamento e implementação em Java/web.
+
+Objetivos específicos
+1. Entender o problema antes de programar.
+2. Criar uma solução com escopo viável para o tempo disponível.
+3. Trabalhar em dupla usando GitHub como ambiente de colaboração.
+4. Produzir documentação mínima: problema, requisitos, casos de uso, modelo de dados e backlog.
+5. Desenvolver um MVP simples, preferencialmente web, utilizando Java no back-end ou como base lógica do projeto.
+6. Utilizar IA como apoio para planejamento, revisão, geração de ideias, documentação e estudo, sem substituir o raciocínio da dupla.
+
+Ideia central da apresentação
+A apresentação propõe uma Sprint Zero, ou seja, uma etapa inicial antes da programação intensa. Nessa etapa, os alunos devem entender o problema, escolher um projeto, organizar o backlog, definir papéis, criar repositório no GitHub, mapear casos de uso e iniciar o MVP.
+
+A lógica da apresentação pode ser interpretada assim:
+- Mercado atual: não precisa apenas de digitadores de código, mas de solucionadores de problemas.
+- Escola tradicional: aluno, professor, prova escrita, trabalho no pendrive.
+- Software house: desenvolvedor júnior, Tech Lead/PM, code review e Pull Request no GitHub.
+- Missão: desenvolver sistemas reais unindo modelagem moderna, back-end Java e foco em problema real.
+- Motor do desenvolvimento: aprendizagem baseada em projetos, desenvolvimento colaborativo, code review e projetos reais.
+- Rituais da equipe: backlog, in progress, review e done.
+- Entrega: produto digital ou MVP.
+
+Sugestão de tipos de projeto
+Como o tempo é curto, o ideal é escolher projetos web simples, com cadastro, listagem e controle básico. Exemplos:
+1. Sistema de controle de chamados.
+2. Sistema de agendamento online.
+3. Sistema de biblioteca.
+4. Sistema financeiro simples.
+5. Sistema de pedidos.
+6. Sistema escolar simples.
+7. Sistema de controle de tarefas.
+
+Para uma dupla, o escopo recomendado é:
+- 1 tela inicial ou dashboard simples.
+- 1 cadastro principal.
+- 1 listagem.
+- 1 edição ou exclusão simples, se houver tempo.
+- 1 regra de negócio clara.
+- 1 modelo de dados simples com 2 ou 3 entidades.
+
+Exemplo de projeto viável
+Sistema de controle de chamados escolares.
+
+Problema:
+A escola recebe solicitações de manutenção, suporte ou organização, mas não possui um fluxo simples para registrar e acompanhar os chamados.
+
+Usuários:
+- Solicitante.
+- Responsável pelo atendimento.
+
+Funcionalidades principais:
+- Cadastrar chamado.
+- Listar chamados.
+- Alterar status: aberto, em andamento, resolvido.
+- Registrar prioridade.
+- Filtrar por status.
+
+Entidades iniciais:
+- Usuario.
+- Chamado.
+- Categoria.
+
+Tecnologias possíveis
+Caminho mais simples:
+- HTML, CSS e JavaScript no front-end.
+- Java com Spring Boot no back-end, se a turma já conseguir acompanhar.
+- Banco de dados H2, MySQL ou PostgreSQL, dependendo da infraestrutura.
+- GitHub para versionamento.
+
+Caminho alternativo, caso Spring Boot seja pesado:
+- Front-end com HTML, CSS e JS.
+- Lógica em Java separada, simulando regras de negócio.
+- Banco ou armazenamento simplificado no início.
+- Evolução posterior para API.
+
+Uso do GitHub no projeto
+O GitHub deve ser usado como parte do aprendizado profissional. Como o trabalho será em dupla, o fluxo pode ser simples:
+
+1. Criar um repositório por dupla.
+2. Adicionar o colega como colaborador.
+3. Criar um README.md com nome do projeto, integrantes, problema, objetivo, funcionalidades e tecnologias.
+4. Usar Issues para tarefas do backlog.
+5. Usar commits pequenos e claros.
+6. Usar branches quando possível:
+   - main: versão estável.
+   - dev: desenvolvimento.
+   - feature/cadastro-chamado: tarefa específica.
+7. Usar Pull Requests para revisar antes de juntar alterações.
+
+Sugestão de divisão da dupla
+Aluno A:
+- README, requisitos, casos de uso, modelagem e parte do front-end.
+
+Aluno B:
+- Estrutura do projeto, back-end Java, banco de dados e GitHub.
+
+Ambos:
+- Revisam as entregas, testam o sistema e apresentam o resultado.
+
+IA no projeto
+Com Gemini Edu, os alunos podem utilizar IA para:
+- Entender o problema.
+- Gerar ideias de funcionalidades.
+- Revisar requisitos.
+- Melhorar textos do README.
+- Sugerir casos de uso.
+- Explicar erros de código.
+- Gerar exemplos de estrutura de projeto.
+- Criar perguntas de validação com usuários.
+
+A IA não deve substituir a autoria. Uma boa regra é: a dupla pode pedir ajuda, mas deve entender e explicar tudo que entregar.
+
+Prompt principal para Gemini, NotebookLM ou Claude
+Analise a apresentação anexada sobre Sprint Zero, Análise e Projeto de Sistemas, e transforme o conteúdo em um plano prático de desenvolvimento de projeto para uma turma do 3º ano do Ensino Médio Técnico em Desenvolvimento de Sistemas.
+
+Contexto: a atividade será feita em dupla, na unidade curricular de Análise e Projetos de Sistemas, com integração à linguagem Java. A turma já estudou variáveis, métodos, estruturas de controle, arrays, instâncias de classes e POO básica. Também possui noções iniciais de modelagem de dados relacional, modelagem conceitual e lógica, e comandos SQL simples como SELECT e INSERT.
+
+Temos apenas 2 aulas presenciais de 50 minutos por semana durante o 2º trimestre. O foco deve ser desenvolver um MVP web simples, com escopo realista, utilizando GitHub para colaboração entre a dupla.
+
+Quero que você produza:
+1. Uma explicação clara do objetivo da Sprint Zero.
+2. Um roteiro de projeto por etapas.
+3. Uma sugestão de cronograma por semana, considerando pouco tempo presencial.
+4. Uma explicação de como usar GitHub em dupla: repositório, commits, issues, branches e pull requests.
+5. Sugestões de projetos viáveis para alunos do 3º ano.
+6. Um modelo de README.md para o projeto.
+7. Um modelo de backlog inicial.
+8. Um modelo de requisitos funcionais e não funcionais.
+9. Um modelo simples de casos de uso.
+10. Um modelo de entidades para banco de dados.
+11. Sugestões de prompts de IA para ajudar os alunos sem entregar tudo pronto.
+12. Critérios de avaliação para professor.
+13. Uma versão resumida para os alunos entenderem a atividade.
+
+Organize tudo de forma prática, objetiva e aplicável em sala de aula.
+
+Cronograma sugerido
+Considerando o Calendário Escolar 2026 do Paraná, o 2º trimestre vai de 18/05 a 04/09, com 68 dias letivos. Também há recesso escolar de julho e pontos facultativos/feriados como Corpus Christi em 04/06 e ponto facultativo em 05/06.
+
+Como a turma tem 2 aulas de 50 minutos por semana, em um único encontro semanal:
+- Se a aula for segunda, terça ou quarta: aproximadamente 14 encontros, 28 aulas, 1.400 minutos, cerca de 23h20.
+- Se a aula for quinta ou sexta: aproximadamente 13 encontros, 26 aulas, 1.300 minutos, cerca de 21h40, pois 04/06 e 05/06 impactam diretamente esses dias.
+
+Esse cálculo pode mudar conforme calendário interno da escola, conselhos de classe, eventos, avaliações institucionais ou alterações locais.
+
+Distribuição sugerida por semanas
+Semana 1: Apresentação da Sprint Zero, formação das duplas e escolha do problema.
+Semana 2: Definição do projeto, público-alvo, problema e solução proposta.
+Semana 3: Levantamento de requisitos e criação do README inicial.
+Semana 4: Casos de uso e protótipo simples de telas.
+Semana 5: Modelagem conceitual e lógica do banco.
+Semana 6: Criação do repositório GitHub, organização das Issues e backlog.
+Semana 7: Estrutura inicial do projeto web.
+Semana 8: Implementação do cadastro principal.
+Semana 9: Implementação da listagem e organização visual.
+Semana 10: Regras de negócio e ajustes no banco ou dados simulados.
+Semana 11: Testes, correções e revisão por outra dupla ou professor.
+Semana 12: Melhorias de interface, documentação e organização do GitHub.
+Semana 13: Preparação da apresentação final.
+Semana 14: Entrega, apresentação e retrospectiva.
+
+Entregáveis recomendados
+1. README.md completo.
+2. Repositório GitHub organizado.
+3. Backlog com tarefas.
+4. Requisitos funcionais e não funcionais.
+5. Casos de uso.
+6. Modelo de dados.
+7. Protótipo ou telas.
+8. MVP funcional.
+9. Apresentação final.
+10. Relato do uso de IA.
+
+Critérios de avaliação
+- Clareza do problema e da solução.
+- Organização da documentação.
+- Uso adequado do GitHub.
+- Coerência entre requisitos, casos de uso, banco e sistema.
+- Funcionalidade do MVP.
+- Participação equilibrada da dupla.
+- Capacidade de explicar o código e decisões tomadas.
+- Uso responsável da IA.
+
+Modelo de README.md
+# Nome do Projeto
+
+## Integrantes
+- Nome 1
+- Nome 2
+
+## Problema
+Descrever o problema que o sistema pretende resolver.
+
+## Objetivo
+Explicar o objetivo do sistema.
+
+## Público-alvo
+Informar quem usará o sistema.
+
+## Funcionalidades
+- Funcionalidade 1
+- Funcionalidade 2
+- Funcionalidade 3
+
+## Tecnologias
+- Java
+- HTML
+- CSS
+- JavaScript
+- Banco de dados
+- GitHub
+
+## Modelagem
+Inserir resumo das entidades e relacionamentos.
+
+## Como executar
+Explicar como rodar o projeto.
+
+## Status do projeto
+Em desenvolvimento.
+
+Prompts úteis para os alunos
+1. Me ajude a transformar este problema em requisitos funcionais e não funcionais, sem criar funcionalidades complexas demais.
+2. Revise este README e diga o que está confuso ou incompleto.
+3. Sugira casos de uso simples para este sistema, considerando que somos alunos do Ensino Médio Técnico.
+4. Explique este erro Java de forma simples e me mostre onde devo investigar.
+5. Me ajude a dividir este projeto em tarefas pequenas para cadastrar no GitHub Issues.
+6. Analise se este escopo é viável para 13 ou 14 encontros de 2 aulas.
+7. Me ajude a criar uma apresentação final explicando problema, solução, modelagem, GitHub e MVP.
+
+Conclusão
+O projeto deve ser conduzido como uma experiência realista, mas simples. O maior objetivo não é criar um sistema grande, e sim fazer os alunos entenderem o ciclo básico de desenvolvimento: problema, análise, requisitos, modelagem, organização, versionamento, implementação, teste e apresentação.
